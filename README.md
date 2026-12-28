@@ -11,6 +11,8 @@ Lightweight RTL/LTR direction provider, Arabic currency & Hijri date formatters,
 npm install @mohmad-dev/next-rtl-kit
 ```
 
+> React is an optional peer dependency: the root entry (`DirectionProvider`, `useDirection`) needs React 18/19, while `@mohmad-dev/next-rtl-kit/server` works without React (for example in route handlers or plain Node).
+
 ## Usage
 
 ### 1. Direction Provider & `useDirection`
